@@ -1,4 +1,4 @@
 # **LearnerX**
 ***
->_<b>An online learning platform</b>_
+>_<b>Application code managed here</b>_
 
